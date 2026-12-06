@@ -1,0 +1,51 @@
+# SpermTraceJ — initial privacy/build exclusions (GOV-03)
+# This file is a precaution, not a security boundary.
+# Inspect all staged files and their contents before committing.
+
+# Private scientific material and local profiles
+/private/
+/data/
+/datasets/
+/experimental/
+/projects/
+/profiles-private/
+/private-profiles/
+/.sperm-morphometry/
+**/.sperm-morphometry/
+*.morfproj
+*.morfproj.*
+*.xlsx
+*.xls
+*.csv
+*.log
+/logs/
+/backups/
+/archive/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+/local.properties
+/secrets/
+/.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated build output and unreviewed packages
+/build/
+/target/
+/out/
+/dist/
+*.class
+*.jar
+*.zip
+*.7z
+*.tar.gz
+# Reviewed dependencies or scientific fixtures require an explicit
+# documented exception; do not force-add private data.
