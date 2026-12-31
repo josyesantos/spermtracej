@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Arredondada">
+  <title>Arredondada / Round</title>
+  <desc>Cabeça aproximadamente circular em projeção bidimensional.</desc>
+  <style>
+  .head { fill: #D7D7D7; stroke: #F4F4F4; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+  .helix { fill: none; stroke: #505050; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <path class="head" d="M32 11 C44.5 11 53 20 53 32 C53 44.5 44.5 53 32 53 C19.5 53 11 44.5 11 32 C11 20 19.5 11 32 11 Z"/>
+</svg>

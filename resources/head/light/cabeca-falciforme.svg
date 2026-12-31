@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Falciforme">
+  <title>Falciforme / Falciform</title>
+  <desc>Curvatura e concavidade características ao longo do corpo da cabeça, sem pressupor gancho apical.</desc>
+  <style>
+  .head { fill: #D2D2D2; stroke: #222222; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+  .helix { fill: none; stroke: #333333; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <path class="head" d="M55 7.5 C42 9 25 17.5 17.5 28.5 C8 42 11 52.5 24 59 C21.5 50.5 23.3 40 30 29.5 C36.3 19 45 11.8 55 7.5 Z"/>
+</svg>

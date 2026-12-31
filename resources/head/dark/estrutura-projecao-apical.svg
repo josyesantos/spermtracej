@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Projeção apical">
+  <title>Projeção apical / Apical projection</title>
+  <desc>Prolongamento apical localizado, sem assumir formato obrigatório de gancho.</desc>
+  <style>
+  .head { fill: #D7D7D7; stroke: #F4F4F4; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+  .helix { fill: none; stroke: #505050; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <path class="head" d="M31.5 6.5 L35.7 22.5 C43.4 28.3 47.3 35.7 47 43.3 C46.5 51.8 40.5 58.8 32 59 C23.3 59 17.3 52.1 17 43.4 C16.8 35.7 20.6 28.7 28.5 22.4 Z"/>
+</svg>

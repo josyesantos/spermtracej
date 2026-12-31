@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Gancho apical">
+  <title>Gancho apical / Apical hook</title>
+  <desc>Gancho localizado na região apical, demonstrado esquematicamente sobre uma cabeça ovalada.</desc>
+  <style>
+  .head { fill: #D2D2D2; stroke: #222222; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+  .helix { fill: none; stroke: #333333; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <path class="head" d="M27.8 15.5 C33 8.6 38 7.1 43.4 9.7 C49.6 12.5 51.4 18.9 49.5 24.1 C48.1 17.9 43.2 16.4 40.6 19.5 C37 23.6 41.6 28.1 44.2 33.7 C48.1 43.8 43.2 57 33 58 C22.4 59 16.9 49.2 17.3 38.1 C17.5 29.1 22.1 22.5 27.8 15.5 Z"/>
+</svg>

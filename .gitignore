@@ -49,3 +49,8 @@ Thumbs.db
 *.tar.gz
 # Reviewed dependencies or scientific fixtures require an explicit
 # documented exception; do not force-add private data.
+
+# Pinned release technical inputs (not experimental data)
+!/04_INSUMOS_FIXADOS.csv
+!/05_AVISOS.csv
+!/Variantes_Lucide.csv

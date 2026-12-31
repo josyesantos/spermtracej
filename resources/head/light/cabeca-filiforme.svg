@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Filiforme">
+  <title>Filiforme / Filiform</title>
+  <desc>Cabeça muito estreita e longa, representada como subtipo da forma alongada.</desc>
+  <style>
+  .head { fill: #D2D2D2; stroke: #222222; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+  .helix { fill: none; stroke: #333333; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <path class="head" d="M32 6 C30.1 6 29 20 29 32 C29 44 30.1 58 32 58 C33.9 58 35 44 35 32 C35 20 33.9 6 32 6 Z"/>
+</svg>

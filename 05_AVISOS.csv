@@ -1,0 +1,7 @@
+﻿Arquivo D06;Bytes;SHA-256;Destino previsto no pacote;Destino previsto no JAR;Prova futura
+Barlow_OFL.txt;4377;186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f;third-party-licenses/Barlow_OFL.txt;META-INF/licenses/Barlow_OFL.txt;Registrar caminho efetivo e comparar bytes e SHA-256 após empacotar
+Barriecito_OFL.txt;4495;dc67527c46da0c583d729e2ce03942597345be6d6039ec9f0a5388d759efb58e;third-party-licenses/Barriecito_OFL.txt;META-INF/licenses/Barriecito_OFL.txt;Registrar caminho efetivo e comparar bytes e SHA-256 após empacotar
+ECJ_EPL_2.0.txt;14198;0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303;third-party-licenses/ECJ_EPL_2.0.txt;Fora do plugin;Registrar caminho efetivo e comparar bytes e SHA-256 após empacotar
+ECJ_about.html.txt;1460;ee66d2fb3b4c0d2ed2e7f698bc9ed4e3d6cf77fa5caf40ad03296125db1ac5f0;third-party-licenses/ECJ_about.html.txt;Fora do plugin;Registrar caminho efetivo e comparar bytes e SHA-256 após empacotar
+ImageJ_Disclaimer.txt;512;618725ff649e43605de0fec0a778b4aad24b28c6be9b3cde16295764022f668c;third-party-licenses/ImageJ_Disclaimer.txt;Fora do plugin;Registrar caminho efetivo e comparar bytes e SHA-256 após empacotar
+Lucide_ISC_MIT.txt;3208;b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57;third-party-licenses/Lucide_ISC_MIT.txt;META-INF/licenses/Lucide_ISC_MIT.txt;Registrar caminho efetivo e comparar bytes e SHA-256 após empacotar

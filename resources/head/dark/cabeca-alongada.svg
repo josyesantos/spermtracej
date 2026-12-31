@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Alongada">
+  <title>Alongada / Elongated</title>
+  <desc>Cabeça marcadamente comprida, com largura perceptível.</desc>
+  <style>
+  .head { fill: #D7D7D7; stroke: #F4F4F4; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+  .helix { fill: none; stroke: #505050; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <path class="head" d="M32 6 C25.2 6 23 18 23 32 C23 46 25.2 58 32 58 C38.8 58 41 46 41 32 C41 18 38.8 6 32 6 Z"/>
+</svg>

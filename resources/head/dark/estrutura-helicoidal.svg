@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Helicoidal">
+  <title>Helicoidal / Helical</title>
+  <desc>Arquitetura tridimensional sugerida por faixas helicoidais, não uma coloração ou defeito.</desc>
+  <style>
+  .head { fill: #D7D7D7; stroke: #F4F4F4; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+  .helix { fill: none; stroke: #505050; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <defs><clipPath id="body-clip"><path d="M37 8 C43 10.5 46 18 45.3 25 C49.2 31.6 48.1 39.6 43.5 46.2 C40 52.6 37 57.4 34 60 C24 57.6 20 48.4 20.2 38 C20.3 29.4 23.8 21 30.5 13.5 C33.5 9.5 35.2 8 37 8 Z"/></clipPath></defs><path class="head" d="M37 8 C43 10.5 46 18 45.3 25 C49.2 31.6 48.1 39.6 43.5 46.2 C40 52.6 37 57.4 34 60 C24 57.6 20 48.4 20.2 38 C20.3 29.4 23.8 21 30.5 13.5 C33.5 9.5 35.2 8 37 8 Z"/><g clip-path="url(#body-clip)"><path class="helix" d="M24 23 C31 22 37 18 45 14"/><path class="helix" d="M18 38 C29 35 39 31 49 25"/><path class="helix" d="M19 50 C28 45 38 42 48 36"/><path class="helix" d="M28 60 C32 55 39 51 46 47"/></g>
+</svg>
