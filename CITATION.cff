@@ -5,5 +5,19 @@ title: SpermTraceJ
 authors:
   - family-names: Santos
     given-names: Josye Bianca
+    orcid: "https://orcid.org/0000-0003-2317-5279"
 version: "0.9.0"
 abstract: "ImageJ/Fiji plugin for interactive sperm head morphometry, review and descriptive reporting."
+date-released: "2026-12-31"
+url: "https://github.com/josyesantos/spermtracej/releases/tag/v0.9.0"
+repository-code: "https://github.com/josyesantos/spermtracej"
+license: GPL-3.0-only
+keywords:
+  - sperm morphometry
+  - sperm morphology
+  - animal reproduction
+  - reproductive biology
+  - ImageJ
+  - Fiji
+  - image analysis
+  - scientific software
