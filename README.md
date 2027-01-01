@@ -41,6 +41,6 @@ As medidas incluem área, perímetro, comprimento e largura da cabeça. As propo
 
 [Build instructions / Compilação](BUILDING.md) · [Contact / Contato](mailto:spermtracej@gmail.com)
 
-Josye Bianca Santos — idealization / idealização.
+Josye Bianca Santos — conceptualization / idealização.
 
 [Citation / Citação](CITATION.cff) · [GPL-3.0-only](LICENSE) · [License scope / Escopo da licença](LICENSES_SCOPE.md) · [Third-party notices / Avisos de terceiros](THIRD_PARTY_NOTICES.md) · [AI disclosure / Assistência de IA](AI_DISCLOSURE.md)
