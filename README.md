@@ -7,7 +7,7 @@
 
 ## English
 
-[Download — version 0.9.0](https://github.com/josyesantos/spermtracej/releases) · [User manual](docs/User_Manual_EN.md) · [Methods and limitations](docs/Methods_EN.md)
+[Download — version 0.9.0](https://github.com/josyesantos/spermtracej/releases/tag/v0.9.0) · [User manual](docs/User_Manual_EN.md) · [Methods and limitations](docs/Methods_EN.md)
 
 SpermTraceJ is a free and open-source plugin for ImageJ/Fiji, developed with the assistance of artificial intelligence for sperm head morphometry.
 
@@ -23,7 +23,7 @@ Measurements include head area, perimeter, length and width. Assisted proposals 
 
 ## Português
 
-[Download — versão 0.9.0](https://github.com/josyesantos/spermtracej/releases) · [Manual do usuário](docs/User_Manual_PT.md) · [Métodos e limitações](docs/Metodos_PT.md)
+[Download — versão 0.9.0](https://github.com/josyesantos/spermtracej/releases/tag/v0.9.0) · [Manual do usuário](docs/User_Manual_PT.md) · [Métodos e limitações](docs/Metodos_PT.md)
 
 O SpermTraceJ é um plugin gratuito e de código aberto para ImageJ/Fiji, desenvolvido com auxílio de inteligência artificial e destinado à morfometria de cabeças espermáticas.
 
